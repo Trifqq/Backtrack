@@ -2,11 +2,22 @@
 
 Saves the last moments of your game when you press a hotkey. For Windows 10 and 11.
 
-**[Download Backtrack 0.6.0](https://raw.githubusercontent.com/Trifqq/Backtrack/main/downloads/Backtrack_0.6.0_x64-setup.exe)**
+**[Download Backtrack 0.6.1](https://raw.githubusercontent.com/Trifqq/Backtrack/main/downloads/Backtrack_0.6.1_x64-setup.exe)**
 
 Once installed, Backtrack updates itself from here. Windows may warn that the app is from an unknown publisher, because it isn't signed with a paid certificate.
 
 # What changed
+
+## 0.6.1
+
+2027-01-01
+
+- Your newest clip or screenshot opens the library on a big screen, ready to play, copy or send
+- Clips and screenshots open larger, with the details and buttons together underneath
+- The full screen button always works, and Escape takes you back to the clip
+- Chat groups messages sent close together and shows shared clips as small screens
+- Redesigned profile cards, where you can also accept or decline a friend request
+- Clearer settings and setup, with theme and wallpaper previews that show what you get
 
 ## 0.6.0
 

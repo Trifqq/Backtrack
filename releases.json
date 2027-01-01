@@ -1,5 +1,18 @@
 [
   {
+    "version": "0.6.1",
+    "date": "2027-01-01T21:48:51.658Z",
+    "notes": [
+      "Your newest clip or screenshot opens the library on a big screen, ready to play, copy or send",
+      "Clips and screenshots open larger, with the details and buttons together underneath",
+      "The full screen button always works, and Escape takes you back to the clip",
+      "Chat groups messages sent close together and shows shared clips as small screens",
+      "Redesigned profile cards, where you can also accept or decline a friend request",
+      "Clearer settings and setup, with theme and wallpaper previews that show what you get"
+    ],
+    "file": "Backtrack_0.6.1_x64-setup.exe"
+  },
+  {
     "version": "0.6.0",
     "date": "2027-01-01T21:38:30.564Z",
     "notes": [
