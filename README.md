@@ -2,11 +2,19 @@
 
 Saves the last moments of your game when you press a hotkey. For Windows 10 and 11.
 
-**[Download Backtrack 0.5.0](https://raw.githubusercontent.com/Trifqq/Backtrack/main/downloads/Backtrack_0.5.0_x64-setup.exe)**
+**[Download Backtrack 0.6.0](https://raw.githubusercontent.com/Trifqq/Backtrack/main/downloads/Backtrack_0.6.0_x64-setup.exe)**
 
 Once installed, Backtrack updates itself from here. Windows may warn that the app is from an unknown publisher, because it isn't signed with a paid certificate.
 
 # What changed
+
+## 0.6.0
+
+2027-01-01
+
+- New look: bolder headings, deeper surfaces, and buttons, menus and dialogs that feel better to use
+- The ring around the pause button fills up with the seconds Backtrack is holding for you
+- A clearer sidebar for friends, requests and unread messages
 
 ## 0.5.0
 

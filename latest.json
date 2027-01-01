@@ -1,11 +1,11 @@
 {
-  "version": "0.5.0",
-  "notes": "- Take a screenshot while you play with Alt + F11. It is saved at full size next to your clips\n- Change the speed of a clip from 0.25x to 2x, also in full screen\n- Copy for Discord makes a 19 MB copy of a clip, ready to paste\n- Add a short bio to your profile\n- Text stays readable on every theme and wallpaper\n- Your own themes can set button, line and warning colours\n- Fixed clips that could not be deleted\n- Update checks try again and use a second address when the first one fails\n- Uses less memory and processor while clipping",
-  "pub_date": "2027-01-01T20:41:09.087Z",
+  "version": "0.6.0",
+  "notes": "- New look: bolder headings, deeper surfaces, and buttons, menus and dialogs that feel better to use\n- The ring around the pause button fills up with the seconds Backtrack is holding for you\n- A clearer sidebar for friends, requests and unread messages",
+  "pub_date": "2027-01-01T21:38:30.564Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSOExwWThWVEh3TnR2TlIzZUxjMVAzWWlzUyszeTh6U3cxSW9IUitWRU5JMUU1dkdtVVJQTy8yRGI1aEpPWFhCWldaZkNEd0x0cEZMTWw5RVBYZk5ubkRTQnZEa01QSXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODM1OTA4CWZpbGU6QmFja3RyYWNrXzAuNS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMAp2RVBXbUhPTWRCZXVSQVdTRlYyZDhQNk42aWJUL2lvNGoyVDdmRE9xWUtMS0pFTlBkYWFaK29IYjdOQjdiSXZTNysweENxUi9Cd3l2SEM1UklHN0lEZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Trifqq/Backtrack/main/downloads/Backtrack_0.5.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSOExwWThWVEh3Tms4a2pEK29QSjJqMEdwZCtJMk92Z28vUjd0aW5mUGpCRy9mUWxZNzJMSWl2eXhiNGhFNWtWQkdOckVmdjl1emJKZTNvczNrcnJTRlZheDYyWVdFK2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODM5NDAyCWZpbGU6QmFja3RyYWNrXzAuNi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMApUaGVEb2J1bHVjTFNuNUNtc0lqeHU1bk9lUGQ4RUZoK2dvQm1VeWpwREd3TGwzK1BVVjNGdWlSM0xGcGh5U3g5cVFHMklBRjg0Qzlxb051eGdnNGZDZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Trifqq/Backtrack/main/downloads/Backtrack_0.6.0_x64-setup.exe"
     }
   }
 }
