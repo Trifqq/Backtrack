@@ -1,0 +1,20 @@
+# Backtrack
+
+Saves the last moments of your game when you press a hotkey. For Windows 10 and 11.
+
+**[Download Backtrack 0.4.0](https://raw.githubusercontent.com/Trifqq/Backtrack/main/downloads/Backtrack_0.4.0_x64-setup.exe)**
+
+Once installed, Backtrack updates itself from here. Windows may warn that the app is from an unknown publisher, because it isn't signed with a paid certificate.
+
+# What changed
+
+## 0.4.0
+
+2027-01-01
+
+- Make your own themes and save them
+- Clips you move into a collection now show only there
+- Clips are listed newest first, up to four in a row
+- The pause button moved to the top right, and the bottom bar is gone
+- Smoother liquid glass edges
+- Backtrack updates itself from its new download page
