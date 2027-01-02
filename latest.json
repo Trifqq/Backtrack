@@ -1,11 +1,11 @@
 {
-  "version": "0.7.0",
-  "notes": "- Profile banners: add a wide picture to the top of your profile in Settings, under Profile\n- Add contributors to a clip: they are tagged, get a message, and receive an encrypted copy\n- Download just the part you want, in original quality or as a smaller file\n- Collections can have their own image\n- A new sound when a clip is saved\n- Moderators have their own page for reported profiles\n- The terms now cover banners, contributors and moderator reports, so you'll be asked to accept them again",
-  "pub_date": "2027-01-02T01:30:36.049Z",
+  "version": "0.7.1",
+  "notes": "- Bios are now centered on profiles",
+  "pub_date": "2027-01-02T10:36:14.282Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSOExwWThWVEh3Tmo0VjFlNDVNWXVDUnJ1OFFUSU1Lby9tQXNRYXNPd0IyeWFIbVJRYUJVamZPNDdVRU5jc1QvNE9KUzRYMXFmOEFnZWg0SkpaK0w4Z21kUEFwcHlXbmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODUwNTIxCWZpbGU6QmFja3RyYWNrXzAuNy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMApGcHJwWDBuRmluTzNjQjZMMVE4QjRkY3FtNE5WdmtwaVN2S0FkSFAzR1FtajFQLzZtSS9IN1JQSTRnNGl3eDZyRUhpcFhYekFaeHBRL3A4b0d6OENCdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Trifqq/Backtrack/main/downloads/Backtrack_0.7.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSOExwWThWVEh3TmpxcjluWEhMNzQ4cXArSnI3RWpiY3QvZ2dnYjBCazdrTnV5WHZpcUx0M2kvV2c0d1hIbCtKejRpdzRRaWtDNXNUTlpUOStIQUFla2xNZWpkZEtOZmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODg2MDg2CWZpbGU6QmFja3RyYWNrXzAuNy4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMQo5TWNGYThaRmxjN2JJckN6REcyMGFYYXhyNGFxM3gzOUpPTjduVStibVpkaFVHOUs0ZzdGNWVFeVI2ZzE1R0IvSFJlODRMeWpGNkh0dnVnMVY0OStBUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Trifqq/Backtrack/main/downloads/Backtrack_0.7.1_x64-setup.exe"
     }
   }
 }

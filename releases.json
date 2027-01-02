@@ -1,5 +1,13 @@
 [
   {
+    "version": "0.7.1",
+    "date": "2027-01-02T10:36:14.282Z",
+    "notes": [
+      "Bios are now centered on profiles"
+    ],
+    "file": "Backtrack_0.7.1_x64-setup.exe"
+  },
+  {
     "version": "0.7.0",
     "date": "2027-01-02T01:30:36.049Z",
     "notes": [

@@ -2,11 +2,17 @@
 
 Saves the last moments of your game when you press a hotkey. For Windows 10 and 11.
 
-**[Download Backtrack 0.7.0](https://raw.githubusercontent.com/Trifqq/Backtrack/main/downloads/Backtrack_0.7.0_x64-setup.exe)**
+**[Download Backtrack 0.7.1](https://raw.githubusercontent.com/Trifqq/Backtrack/main/downloads/Backtrack_0.7.1_x64-setup.exe)**
 
 Once installed, Backtrack updates itself from here. Windows may warn that the app is from an unknown publisher, because it isn't signed with a paid certificate.
 
 # What changed
+
+## 0.7.1
+
+2027-01-02
+
+- Bios are now centered on profiles
 
 ## 0.7.0
 
