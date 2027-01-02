@@ -1,11 +1,11 @@
 {
-  "version": "0.6.1",
-  "notes": "- Your newest clip or screenshot opens the library on a big screen, ready to play, copy or send\n- Clips and screenshots open larger, with the details and buttons together underneath\n- The full screen button always works, and Escape takes you back to the clip\n- Chat groups messages sent close together and shows shared clips as small screens\n- Redesigned profile cards, where you can also accept or decline a friend request\n- Clearer settings and setup, with theme and wallpaper previews that show what you get",
-  "pub_date": "2027-01-01T21:48:51.658Z",
+  "version": "0.7.0",
+  "notes": "- Profile banners: add a wide picture to the top of your profile in Settings, under Profile\n- Add contributors to a clip: they are tagged, get a message, and receive an encrypted copy\n- Download just the part you want, in original quality or as a smaller file\n- Collections can have their own image\n- A new sound when a clip is saved\n- Moderators have their own page for reported profiles\n- The terms now cover banners, contributors and moderator reports, so you'll be asked to accept them again",
+  "pub_date": "2027-01-02T01:30:36.049Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSOExwWThWVEh3TmlLMlUxbUJxSjZTSnpYWjZkV0Y4b0IwRkl2cmNXbWFFZEROTmVlMXBKVFQrNzlGbE1iQVpKZ0ZGdmxIbkVsN3lMOFg5RDdMVHNxc1BhODFjcStNQndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODM5OTY3CWZpbGU6QmFja3RyYWNrXzAuNi4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMQpCZU1zN1hFeUdYekdFeVo0aWlzM3EyQ0dadk5SNlFsWW53am82RElTVFJZUWUrOVZHSS9mMFhrWjl0WVNiNkdCb25oUFhESGdzQnZQZWorUjJ1U1VEZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Trifqq/Backtrack/main/downloads/Backtrack_0.6.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSOExwWThWVEh3Tmo0VjFlNDVNWXVDUnJ1OFFUSU1Lby9tQXNRYXNPd0IyeWFIbVJRYUJVamZPNDdVRU5jc1QvNE9KUzRYMXFmOEFnZWg0SkpaK0w4Z21kUEFwcHlXbmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODUwNTIxCWZpbGU6QmFja3RyYWNrXzAuNy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMApGcHJwWDBuRmluTzNjQjZMMVE4QjRkY3FtNE5WdmtwaVN2S0FkSFAzR1FtajFQLzZtSS9IN1JQSTRnNGl3eDZyRUhpcFhYekFaeHBRL3A4b0d6OENCdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Trifqq/Backtrack/main/downloads/Backtrack_0.7.0_x64-setup.exe"
     }
   }
 }

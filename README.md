@@ -2,11 +2,23 @@
 
 Saves the last moments of your game when you press a hotkey. For Windows 10 and 11.
 
-**[Download Backtrack 0.6.1](https://raw.githubusercontent.com/Trifqq/Backtrack/main/downloads/Backtrack_0.6.1_x64-setup.exe)**
+**[Download Backtrack 0.7.0](https://raw.githubusercontent.com/Trifqq/Backtrack/main/downloads/Backtrack_0.7.0_x64-setup.exe)**
 
 Once installed, Backtrack updates itself from here. Windows may warn that the app is from an unknown publisher, because it isn't signed with a paid certificate.
 
 # What changed
+
+## 0.7.0
+
+2027-01-02
+
+- Profile banners: add a wide picture to the top of your profile in Settings, under Profile
+- Add contributors to a clip: they are tagged, get a message, and receive an encrypted copy
+- Download just the part you want, in original quality or as a smaller file
+- Collections can have their own image
+- A new sound when a clip is saved
+- Moderators have their own page for reported profiles
+- The terms now cover banners, contributors and moderator reports, so you'll be asked to accept them again
 
 ## 0.6.1
 

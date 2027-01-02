@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.7.0",
+    "date": "2027-01-02T01:30:36.049Z",
+    "notes": [
+      "Profile banners: add a wide picture to the top of your profile in Settings, under Profile",
+      "Add contributors to a clip: they are tagged, get a message, and receive an encrypted copy",
+      "Download just the part you want, in original quality or as a smaller file",
+      "Collections can have their own image",
+      "A new sound when a clip is saved",
+      "Moderators have their own page for reported profiles",
+      "The terms now cover banners, contributors and moderator reports, so you'll be asked to accept them again"
+    ],
+    "file": "Backtrack_0.7.0_x64-setup.exe"
+  },
+  {
     "version": "0.6.1",
     "date": "2027-01-01T21:48:51.658Z",
     "notes": [
